@@ -1,5 +1,8 @@
+
 body {
   margin: 0;
+  background-color: #0A0A0F;
+  color: #E0E0FF;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
@@ -8,6 +11,237 @@ body {
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
 }
+
+button {
+  background-color: #A64DFF;
+  color: #E0E0FF;
+}
+
+.App {
+  color: #E0E0FF;
+  height: 30px;
+  background-color: #1E0B2F;
+  padding: 30px;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: bold;
+  font-size: 40px;
+  box-shadow: 4px 4px 10px rgba(149, 0, 255, 0.849);
+}
+
+.searchbar {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search {
+  background-color: transparent;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  flex: 1;
+  color: #E0E0FF;
+  min-width: 0; 
+}
+
+.search-image {
+  width: 30px;
+  padding-left: 10px;
+}
+
+.hi {
+  border: 2px solid #A64DFF;
+  box-shadow: 4px 4px 10px rgba(149, 0, 255, 0.849);
+  border-radius: 20px;
+  background-color: #12121A;
+  width: 80%;
+  max-width: 400px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search::placeholder {
+  color: #bfa8d9;
+}
+
+.moviebox {
+  background: #12121A;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+
+.moviebox:hover {
+  transform: scale(1.03);
+  border-color: #A64DFF;
+  box-shadow: 0 0 10px #A64DFF;
+}
+
+.moviebox img {
+  border-radius: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  height: auto;
+}
+
+.movie-container {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 25px;
+  padding: 5px 20px;
+}
+
+.button-s {
+  border: none;
+  outline: none;
+  background-color: #12121A;
+  color: #A64DFF;
+  margin-right: 30px;
+  cursor: pointer;
+}
+
+.button-s:hover {
+  background: #12121A;
+  transition: 0.3s ease;
+  border-radius: 20px;
+  color: #E0E0FF;
+}
+
+.result-image {
+  padding-top: 20px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.result-text {
+  font-weight: bold;
+  color: #E0E0FF;
+  border: 1px solid grey;
+  text-align: center;
+  border-radius: 50px;
+  width: 100%;
+  max-width: 200px;
+  padding: 5px;
+  box-shadow: 4px 4px 10px rgba(149, 0, 255, 0.412);
+  cursor: pointer;
+}
+
+.view-details {
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  box-shadow: 4px 4px 10px rgba(149, 0, 255, 0.283);
+  cursor: pointer;
+}
+
+.view-details:hover {
+  transform: scale(1.09);
+}
+
+.but-m {
+  border: 1px solid transparent;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 40px;
+  margin-bottom: 10px;
+}
+
+.but-m:hover {
+  background-color: #8f3ceb;
+  color: rgb(128, 0, 26);
+  transition: 0.3s ease;
+  box-shadow: 4px 4px 10px #A64DFF66;
+}
+
+.dem {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.back-button {
+  padding: 10px;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: #A64DFF;
+  color: #E0E0FF;
+  box-shadow: 0 0 20px #a64dffcc;
+  border: none;
+  font-weight: bold;
+}
+
+.but-contain {
+  padding-top: 20px;
+  padding-left: 10px;
+}
+
+.details {
+  padding: 30px;
+  max-width: 90%;
+  margin: 40px auto;
+  background: #1E0B2F;
+  border-radius: 20px;
+  color: #E0E0FF;
+  box-shadow: 0 0 20px #a64dffa2;
+}
+
+.details img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+
+
+
+@media (max-width: 1024px) {
+  .movie-container {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+  }
+
+  .App {
+    font-size: 36px;
+    padding: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .movie-container {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+
+  .App {
+    font-size: 28px;
+    padding: 15px;
+  }
+
+  .hi {
+    width: 90%;
+  }
+
+  .search-image {
+    width: 25px;
+  }
+
+  button,
+  .but-m {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
+
